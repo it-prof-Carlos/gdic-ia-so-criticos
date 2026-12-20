@@ -92,6 +92,6 @@ python -m gdic.cli mineria --provincia Salta
 - Evaluación de riesgo con modelos de IA (detección de anomalías en series operativas).
 - Docker y CI (GitHub Actions).
 
-## Cómo citar / contacto
 
-Carlos Gallardo · [LinkedIn](https://www.linkedin.com/in/carlos-gallardo-746059194) · [GitHub](https://github.com/CharlyGS)
+Carlos Gallardo · LinkedIn](https://www.linkedin.com/in/carlos-gallardo-746059194 · 
+                  GitHub](https://github.com/CharlyGS
