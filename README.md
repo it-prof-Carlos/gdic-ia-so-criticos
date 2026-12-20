@@ -1,4 +1,4 @@
-# Proyecto Gestión de Datos en Infraestructuras Críticas · SO Distribuidos
+# Sistema Gestión de Datos en Infraestructuras Críticas · SO Distribuidos
 
 **Gestión de Datos y Ciberseguridad en IA para Sistemas Operativos Distribuidos en infraestructuras críticas operativas en sobre el  norte de la Republica  Argentina.**
 
