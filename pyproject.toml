@@ -1,0 +1,18 @@
+[project]
+name = "gdic-ia-so-criticos"
+version = "0.1.0"
+description = "Gestión de Datos en Infraestructuras Críticas - SO Distribuidos (MCP + dashboard)"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2.0,<2", "httpx>=0.27"]
+authors = [{ name = "Carlos Gallardo" }]
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.36", "pandas>=2.0"]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
