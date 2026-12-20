@@ -1,6 +1,6 @@
 # Proyecto Gestión de Datos en Infraestructuras Críticas · SO Distribuidos
 
-**Gestión de datos y ciberseguridad en IA para Sistemas Operativos Distribuidos en infraestructuras críticas del norte de Argentina.**
+**Gestión de Datos y Ciberseguridad en IA para Sistemas Operativos Distribuidos en infraestructuras críticas operativas en sobre el  norte de la Republica  Argentina.**
 
 Servidor **MCP (Model Context Protocol)** y dashboard que permiten a un asistente de IA (o a una persona) consultar los **datos abiertos de Argentina** ([datos.gob.ar](https://datos.gob.ar)) orientados a infraestructuras críticas operativas, y que **mide qué tan actualizados y confiables son esos datos** antes de usarlos para decisiones de seguridad.
 
