@@ -9,9 +9,12 @@ Servidor **MCP (Model Context Protocol)** y dashboard que permiten a un asistent
 
 ## Imágenes del frontend (mockups ilustrativos, datos de ejemplo)
 
-| Consulta por sector | Informe de actualidad | Asistente MCP |
-|---|---|---|
-| ![Consulta](docs/images/01_consulta_por_sector.png) | ![Informe](docs/images/02_informe_actualidad.png) | ![MCP](docs/images/03_asistente_mcp.png) |
+<img width="1125" height="596" alt="Captura de pantalla 2026-12-20 175827" src="https://github.com/user-attachments/assets/33ca88f8-b4a5-4a8d-b340-777b87bded1a" />
+
+<img width="1113" height="584" alt="Captura de pantalla 2026-12-20 175856" src="https://github.com/user-attachments/assets/dea9fbbf-dfc4-45f8-af28-83550f7866ca" />
+
+<img width="1116" height="599" alt="Captura de pantalla 2026-12-20 175916" src="https://github.com/user-attachments/assets/b40ec506-ec9f-4cd3-9bbb-6f2c500237d9" />
+
 
 ## ¿Qué problema resuelve?
 
